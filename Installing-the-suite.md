@@ -49,12 +49,15 @@ Before you begin, ensure your system meets the following requirements:
    git clone https://github.com/abmoRobotics/isaac_rover_orbit
    cd isaac_rover_orbit/docker
    ```
-2. **Build and start the Docker container**:
+2. Download terrains from Google Drive:
+   1. Download from Google Drive: https://drive.google.com/file/d/1VXFTD2OgHcsQL_ifO81AzD2HDkA98h93/view?usp=sharing
+   2. Unzip files in root folder of the git repository
+3. **Build and start the Docker container**:
    ```bash
    ./run.sh
    docker exec -it orbit bash
    ```
-3. **Training an Agent Inside the Docker Container**
+4. **Training an Agent Inside the Docker Container**
    To train an agent, use the following command inside the Docker container:
    ```bash
    /workspace/orbit/orbit.sh -p train.py --task="AAURoverEnv-v0" --num_envs=256
