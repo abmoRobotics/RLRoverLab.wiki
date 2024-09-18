@@ -6,11 +6,11 @@ Welcome to the RL-suite documentation! This suite is designed to provide compreh
 
 ## Table of Contents
 
-- [**Installing the suite**](https://github.com/abmoRobotics/isaac_rover_orbit/wiki/Installing-the-suite): Step-by-step guide on how to get the RL-suite up and running on your system.
-- [**Examples of using the suite**](https://github.com/abmoRobotics/isaac_rover_orbit/wiki/Examples): A collection of examples showcasing the capabilities of the RL-suite and how to use it for your projects.
-- [**Task Details**](https://github.com/abmoRobotics/isaac_rover_orbit/wiki/Tasks): Detailed descriptions of the tasks available within the suite, including their objectives, input/output specifications, and evaluation metrics.
-- [**Developing new tasks and adding assets**](https://github.com/abmoRobotics/isaac_rover_orbit/wiki/Development): Guidelines on how to extend the RL-suite by developing new tasks or adding new assets.
-- [**Benchmarks**](https://github.com/abmoRobotics/isaac_rover_orbit/wiki/Benchmarks): Benchmark results for different reinforcement learning algorithms using the tasks provided in the suite.
+- [**Installing the suite**](https://github.com/abmoRobotics/RLRoverLab/wiki/Installing-the-suite): Step-by-step guide on how to get the RL-suite up and running on your system.
+- [**Examples of using the suite**](https://github.com/abmoRobotics/RLRoverLab/wiki/Examples): A collection of examples showcasing the capabilities of the RL-suite and how to use it for your projects.
+- [**Task Details**](https://github.com/abmoRobotics/RLRoverLab/wiki/Tasks): Detailed descriptions of the tasks available within the suite, including their objectives, input/output specifications, and evaluation metrics.
+- [**Developing new tasks and adding assets**](https://github.com/abmoRobotics/RLRoverLab/wiki/Development): Guidelines on how to extend the RL-suite by developing new tasks or adding new assets.
+- [**Benchmarks**](https://github.com/abmoRobotics/RLRoverLab/wiki/Benchmarks): Benchmark results for different reinforcement learning algorithms using the tasks provided in the suite.
 
 ## Getting Help
 
