@@ -46,8 +46,8 @@ Before you begin, ensure your system meets the following requirements:
 
 1. **Clone the repository and navigate to the docker directory**:
    ```bash
-   git clone https://github.com/abmoRobotics/isaac_rover_orbit
-   cd isaac_rover_orbit/docker
+   git clone https://github.com/abmoRobotics/RLRoverLab
+   cd RLRoverLab/docker
    ```
 2. Download terrains from Google Drive:
    1. Download from Google Drive: https://drive.google.com/file/d/1VXFTD2OgHcsQL_ifO81AzD2HDkA98h93/view?usp=sharing
@@ -60,7 +60,7 @@ Before you begin, ensure your system meets the following requirements:
 4. **Training an Agent Inside the Docker Container**
    To train an agent, use the following command inside the Docker container:
    ```bash
-   /workspace/orbit/orbit.sh -p train.py --task="AAURoverEnv-v0" --num_envs=256
+   /workspace/isaac_lab/isaaclab.sh -p train.py --task="AAURoverEnv-v0" --num_envs=256
    ```
 
 ## Native Installation
@@ -93,7 +93,7 @@ If you prefer to install the suite natively without using Docker, follow these s
 
    ```bash
    # Clone Repo
-   git clone https://github.com/abmoRobotics/isaac_rover_orbit
+   git clone https://github.com/abmoRobotics/RLRoverLab
    cd isaac_rover_orbit
 
    # Install Repo (make sure conda is activated)
