@@ -60,6 +60,7 @@ Before you begin, ensure your system meets the following requirements:
 4. **Training an Agent Inside the Docker Container**
    To train an agent, use the following command inside the Docker container:
    ```bash
+   cd examples/02_train
    /workspace/isaac_lab/isaaclab.sh -p train.py --task="AAURoverEnv-v0" --num_envs=256
    ```
 
