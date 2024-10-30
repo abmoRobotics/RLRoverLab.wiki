@@ -55,7 +55,7 @@ Before you begin, ensure your system meets the following requirements:
 3. **Build and start the Docker container**:
    ```bash
    ./run.sh
-   docker exec -it orbit bash
+   docker exec -it rover-lab-base bash
    ```
 4. **Training an Agent Inside the Docker Container**
    To train an agent, use the following command inside the Docker container:
