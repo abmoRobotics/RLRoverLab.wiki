@@ -39,8 +39,9 @@ Before you begin, ensure your system meets the following requirements:
     2. Login with the NGC API as password
    ```docker login nvcr.io
    Username: $oauthtoken
-   Password: -->
+   Password: 
    ```
+-->
 
 ### Building the Docker Image
 
