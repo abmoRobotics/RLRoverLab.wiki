@@ -67,24 +67,24 @@ Before you begin, ensure your system meets the following requirements:
 
 ## Native Installation
 If you prefer to install the suite natively without using Docker, follow these steps:
-1. **Install Isaac Sim 4.1** through the [Omniverse Launcher](https://www.nvidia.com/en-us/omniverse/download/).
+1. **Install Isaac Sim 4.2** through the [Omniverse Launcher](https://www.nvidia.com/en-us/omniverse/download/).
 2. **Install Isaac Lab**
    ```bash
    git clone https://github.com/isaac-sim/IsaacLab
-   cd Orbit
+   cd isaac_lab
 
    # create aliases
-   export ISAACSIM_PATH="${HOME}/.local/share/ov/pkg/isaac_sim-4.1"
+   export ISAACSIM_PATH="${HOME}/.local/share/ov/pkg/isaac_sim-4.2"
    export ISAACSIM_PYTHON_EXE="${ISAACSIM_PATH}/python.sh"
 
    # Create symbolic link
    ln -s ${ISAACSIM_PATH} _isaac_sim
 
    # Create Conda Env
-   ./orbit.sh --conda orbit_env
+   ./isaaclab.sh --conda isaaclab_env
 
    # Activate Env
-   conda activate orbit_env
+   conda activate isaaclab_env
 
    # Install dependencies
    conda --install
