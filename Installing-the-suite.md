@@ -1,6 +1,6 @@
 # Installation Guide
 
-This guide provides detailed instructions for setting up the RL-suite using Docker, which simplifies the installation process of Isaac Sim, ORBIT, and our suite. Additionally, we provide steps for native installation.
+This guide provides detailed instructions for setting up the RL-suite using Docker, which simplifies the installation process of Isaac Sim, Isaac Lab, and our suite. Additionally, we provide steps for native installation.
 
 ## Prerequisites
 
@@ -41,14 +41,14 @@ Before you begin, ensure your system meets the following requirements:
    Username: $oauthtoken
    Password: 
    ```
-- **Nvidia Container Toolkit:**
+
+-->
+- **Docker Compose:**
    1. Install Nvidia Container Toolkit
    2. Verify using
 ```
 docker compose version
 ```
--->
-
 ### Building the Docker Image
 
 1. **Clone the repository and navigate to the docker directory**:
