@@ -44,7 +44,7 @@ Before you begin, ensure your system meets the following requirements:
 
 -->
 - **Docker Compose:**
-   1. Install Nvidia Container Toolkit
+   1. Install Docker Compose
    2. Verify using
 ```
 docker compose version
