@@ -41,6 +41,12 @@ Before you begin, ensure your system meets the following requirements:
    Username: $oauthtoken
    Password: 
    ```
+- **Nvidia Container Toolkit:**
+   1. Install Nvidia Container Toolkit
+   2. Verify using
+```
+docker compose version
+```
 -->
 
 ### Building the Docker Image
