@@ -34,12 +34,12 @@ Before you begin, ensure your system meets the following requirements:
    ```bash
    xhost +local:docker
    ```
--   **Login to NGC**
+<!-- -   **Login to NGC**
     1. [Generate NGC API Key ](https://docs.nvidia.com/ai-enterprise/deployment-guide-spark-rapids-accelerator/0.1.0/appendix-ngc.html)
     2. Login with the NGC API as password
    ```docker login nvcr.io
    Username: $oauthtoken
-   Password: 
+   Password: -->
    ```
 
 ### Building the Docker Image
